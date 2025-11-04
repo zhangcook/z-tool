@@ -1,0 +1,204 @@
+/* Logo 区域 */
+.logo {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.logo h2 {
+    color: white;
+    margin: 0;
+    font-weight: 700;
+    font-size: 24px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.ant-layout-sider-collapsed .logo h2 {
+    font-size: 20px;
+}
+
+/* 侧边栏样式 */
+.ant-layout-sider {
+    background: white;
+}
+
+.ant-menu-item-selected {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%) !important;
+    border-radius: 8px;
+    margin: 4px 8px !important;
+    width: calc(100% - 16px) !important;
+}
+
+.ant-menu-item-selected::after {
+    border-right-color: #667eea !important;
+}
+
+.ant-menu-item {
+    border-radius: 8px;
+    margin: 4px 8px !important;
+    width: calc(100% - 16px) !important;
+    transition: all 0.3s;
+}
+
+.ant-menu-item:hover {
+    background: rgba(102, 126, 234, 0.05) !important;
+}
+
+/* 顶部导航栏 */
+.ant-layout-header {
+    background: white !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+    backdrop-filter: blur(10px);
+}
+
+/* 统计卡片 */
+.ant-statistic-content-value {
+    font-size: 24px !important;
+    font-weight: 600;
+}
+
+.ant-statistic-title {
+    color: #666;
+    font-size: 14px;
+}
+
+/* 卡片样式 */
+.ant-card {
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    transition: all 0.3s;
+}
+
+.ant-card:hover {
+    box-shadow: 0 4px 16px rgba(102, 126, 234, 0.15);
+    transform: translateY(-2px);
+    border-color: rgba(102, 126, 234, 0.2);
+}
+
+.ant-card-head {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    background: linear-gradient(to right, rgba(102, 126, 234, 0.02), transparent);
+}
+
+.ant-card-head-title {
+    font-weight: 600;
+    font-size: 16px;
+    color: #333;
+}
+
+/* 内容区域 */
+.ant-layout-content {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%) !important;
+    min-height: calc(100vh - 64px);
+}
+
+/* 用户下拉菜单 */
+.ant-dropdown-menu-item {
+    transition: all 0.3s;
+}
+
+.ant-dropdown-menu-item:hover {
+    background: rgba(102, 126, 234, 0.08);
+}
+
+/* 可点击的卡片 */
+.ant-card[style*="cursor: pointer"] {
+    cursor: pointer !important;
+}
+
+.ant-card[style*="cursor: pointer"]:hover {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.03), rgba(118, 75, 162, 0.03));
+}
+
+/* 代码展示区域 */
+pre {
+    background: #2d2d2d !important;
+    color: #f8f8f2 !important;
+    padding: 16px !important;
+    border-radius: 8px !important;
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+    overflow-x: auto;
+}
+
+/* 欢迎横幅动画 */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.ant-card:first-child {
+    animation: slideIn 0.5s ease-out;
+}
+
+/* 统计卡片动画 */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.ant-col {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.ant-col:nth-child(1) { animation-delay: 0.1s; }
+.ant-col:nth-child(2) { animation-delay: 0.2s; }
+.ant-col:nth-child(3) { animation-delay: 0.3s; }
+.ant-col:nth-child(4) { animation-delay: 0.4s; }
+
+/* 用户头像 */
+.ant-avatar {
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+    transition: all 0.3s;
+}
+
+.ant-avatar:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+/* 菜单项图标 */
+.ant-menu-item .anticon {
+    font-size: 16px;
+}
+
+/* 侧边栏折叠按钮 */
+.ant-layout-sider-trigger {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* 响应式优化 */
+@media (max-width: 768px) {
+    .ant-layout-header h2 {
+        font-size: 18px;
+    }
+    
+    .ant-card {
+        margin-bottom: 12px;
+    }
+    
+    .logo h2 {
+        font-size: 20px !important;
+    }
+}
+
+
+
+

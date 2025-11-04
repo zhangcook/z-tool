@@ -1,0 +1,66 @@
+.user-profile-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 24px;
+}
+
+.user-profile-container .ant-card {
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.user-profile-container .ant-btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    height: 46px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.user-profile-container .ant-btn-primary:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.user-profile-container .ant-btn-primary[danger] {
+    background: linear-gradient(135deg, #ff4d4f 0%, #cf1322 100%);
+}
+
+.user-profile-container .ant-input,
+.user-profile-container .ant-input-password,
+.user-profile-container .ant-input-affix-wrapper,
+.user-profile-container .ant-select-selector,
+.user-profile-container textarea {
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.user-profile-container .ant-input:focus,
+.user-profile-container .ant-input-affix-wrapper-focused,
+.user-profile-container .ant-select-focused .ant-select-selector,
+.user-profile-container textarea:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.1);
+}
+
+.user-profile-container .ant-tabs-tab {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.user-profile-container .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+    color: #667eea;
+}
+
+.user-profile-container .ant-tabs-ink-bar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.user-profile-container .ant-form-item-label > label {
+    font-weight: 600;
+    color: #333;
+}
+
+
+

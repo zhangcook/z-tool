@@ -1,0 +1,109 @@
+.ide-license-modal .ant-modal-content {
+    background: linear-gradient(180deg, #2c3e50 0%, #34495e 100%);
+    border-radius: 12px;
+    padding: 0;
+    overflow: hidden;
+}
+
+.ide-license-modal .ant-modal-header {
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+.ide-license-modal .ant-modal-body {
+    padding: 0;
+}
+
+.ide-license-modal .ant-modal-close {
+    top: 16px;
+    right: 16px;
+}
+
+.ide-license-modal .ant-modal-close-x {
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    color: white;
+}
+
+.license-modal-content {
+    padding: 32px;
+}
+
+.license-title {
+    color: #5dade2;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.license-ide-name {
+    color: #5dade2;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+.license-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #5dade2, transparent);
+    margin: 24px 0;
+}
+
+.license-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.license-info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+}
+
+.license-label {
+    color: #5dade2;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.license-value {
+    color: white;
+    font-size: 15px;
+    text-align: right;
+}
+
+.license-expiry {
+    color: #f39c12;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/* 响应式 */
+@media (max-width: 600px) {
+    .license-modal-content {
+        padding: 24px;
+    }
+
+    .license-ide-name {
+        font-size: 22px;
+    }
+
+    .license-info-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .license-value {
+        text-align: left;
+    }
+}
+
+
+

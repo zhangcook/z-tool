@@ -1,0 +1,30 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "z-TOOL",
+  "outputfilename": "z-TOOL",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "z-TOOL Contributors",
+    "email": "your-email@example.com"
+  },
+  "info": {
+    "productName": "z-TOOL 个人工具箱",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright © 2025 z-TOOL Contributors",
+    "comments": "个人工具箱 - IDE管理、性能监测、聊天功能等",
+    "companyName": "z-TOOL"
+  },
+  "debug": {
+    "enabled": true,
+    "openInspectorOnStartup": false
+  },
+  "nsisType": "multiple",
+  "obfuscated": false,
+  "garbleargs": "",
+  "assetdir": ".",
+  "builddir": "build",
+  "outputdir": "build/bin"
+}

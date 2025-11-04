@@ -1,0 +1,57 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# Wails build output
+build/bin/
+
+# Frontend
+frontend/dist/
+frontend/node_modules/
+frontend/.vite/
+
+# Logs
+logs/
+*.log
+
+# Cache
+cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.local
+
+# Config files with sensitive data
+config/config.yaml
+!config/config.yaml.example
+
+# Build output with sensitive data
+build/bin/config/
+build/bin/logs/
+build/bin/cache/
+
+# Generated files
+build/windows/installer/wails_tools.nsh
